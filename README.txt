@@ -151,3 +151,8 @@ What changed since the 26 Nov package:
 - Desktop top bar is fixed: the search slot keeps one width and nothing moves between tabs, markets or on typing.
 - Ratio Charts: the index list opens on positive momentum only, with Show more.
 - Viewer: funds are LONG only. No pinch or focus zoom on phone.
+
+29 Nov 2026 build 20261129m (cache ay-viewer-v165)
+- index.html is now the app itself. There is no inner frame any more; the page scrolls natively.
+- app.html is only a small redirect to index.html, kept so old home-screen installs and bookmarks keep working. Upload it too.
+- Upload every file in this folder and replace the old ones. sw.js must be replaced so phones pick up the new build.
