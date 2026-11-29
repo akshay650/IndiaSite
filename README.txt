@@ -137,3 +137,17 @@ If you ever regenerate the VAPID keys, every phone must TURN ON again.
 18 Nov 2026 build (c): ROTATION (desktop, stocks) - the IN UPTREND label is now a chip; click it to switch to IN DOWNTREND (groups whose composite trend is down, momentum order unchanged) and the sort chip becomes FRESH DOWNTREND (newest downtrend first; MOMENTUM stays the default). Phone/landscape, funds and world markets unchanged. sw.js cache ay-viewer-v112, index.html iframes app.html?v=20261125a.
 
 18 Nov 2026 build (d): SCREENER > INDICES - new sub-tab (before VCP SCREENER) screening the 87 Ratio Charts indices (BROAD / SECTORAL / THEMATIC / FACTOR chips on desktop, CATEGORY facet in the phone filters; BROAD default). SHORT = daily rule set on a daily grid (3 months), LONG = weekly + monthly rule set on a weekly grid (13 weeks); index volume = sum of member-stock volumes from the VCP sheet, threshold = per-stock volume x members with data. Rows come from the master export (idxs rows in the pack); click a row = TrendMatrix members. sw.js cache ay-viewer-v113, index.html iframes app.html?v=20261125a.
+
+29 Nov 2026 build (revamp): NEW-LOOK viewer + new-look Exporter. Data as of 27 Nov 2026 for stocks (2,275), 26 Nov for funds, 25 Nov for world / Global X; ADX highs and lows to 27 Nov for every stock. sw.js cache ay-viewer-v158, index.html iframes app.html?v=20261129e. Upload ALL files in this folder: index.html, app.html, sw.js, manifest.json, trend-states.json, sec-map.js, saf-screens.js. Icons already on the server stay as they are.
+What changed since the 26 Nov package:
+- RETRIGGER: fires on the day the close crosses a new pivot, and only if that pivot is at least 10% (SHORT) / 20% (LONG) above the last retriggered pivot or the pivot that started the uptrend. Funds, world and Global X use 5% / 10%.
+- SAF: all screens rebuilt from the 27 Nov screener exports; new screen NANOCAP MULTIBAGGERS; DVH, Recently Listed and Post IPO Master untouched. Sector map: 22 stocks added.
+- PRE-CLOSE tab (stocks): potential uptrends, retriggers and downtrends from same-day prices. Opens 3:00 to 3:30 PM IST on trading days, only when the Intraday Prices sheet (1t2grDQxYMwOzx4iy-ng4PYZ_70bQJ5dm_FbwbbyxQ4s, first tab) carries a date later than the stock closes date. A1 = date (e.g. Nov 30), B1 = Weekly Close on the week's last trading day (LONG is enabled only then), C1 = Nifty 50 level. Stocks not in that sheet are left out. On phone and landscape the tab is under Settings.
+- TRENDMATRIX EXPORT: ADX 14 is calculated from the ADX High Low sheet; a session missing from that sheet (e.g. Muhurat) is skipped.
+- IN SCREENER flag next to the stock name everywhere a stock is listed.
+- Every dropdown has a search box; on desktop just start typing.
+- Dashboard tiles (sectors, industries, fresh uptrends from In Screener stocks, Strategic Alpha Framework, watchlist).
+- Theme: sliding switcher highlight, glass tab bar and search bubble at the bottom on phone, glass rail with search under the tabs in landscape (same seven tabs in every market), tilt / glare on cards, bars fill in.
+- Desktop top bar is fixed: the search slot keeps one width and nothing moves between tabs, markets or on typing.
+- Ratio Charts: the index list opens on positive momentum only, with Show more.
+- Viewer: funds are LONG only. No pinch or focus zoom on phone.
