@@ -152,7 +152,7 @@ What changed since the 26 Nov package:
 - Ratio Charts: the index list opens on positive momentum only, with Show more.
 - Viewer: funds are LONG only. No pinch or focus zoom on phone.
 
-29 Nov 2026 build 20261129m (cache ay-viewer-v165)
+29 Nov 2026 build 20261129p (cache ay-viewer-v167)
 - index.html is now the app itself. There is no inner frame any more; the page scrolls natively.
 - app.html is only a small redirect to index.html, kept so old home-screen installs and bookmarks keep working. Upload it too.
 - Upload every file in this folder and replace the old ones. sw.js must be replaced so phones pick up the new build.
