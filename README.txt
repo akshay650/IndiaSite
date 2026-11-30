@@ -152,7 +152,11 @@ What changed since the 26 Nov package:
 - Ratio Charts: the index list opens on positive momentum only, with Show more.
 - Viewer: funds are LONG only. No pinch or focus zoom on phone.
 
-29 Nov 2026 build 20261129r (cache ay-viewer-v169)
+29 Nov 2026 build 20261129t (cache ay-viewer-v171)
 - index.html is now the app itself. There is no inner frame any more; the page scrolls natively.
 - app.html is only a small redirect to index.html, kept so old home-screen installs and bookmarks keep working. Upload it too.
 - Upload every file in this folder and replace the old ones. sw.js must be replaced so phones pick up the new build.
+
+30 Nov 2026 build 20261130g (cache ay-viewer-v178)
+- TrendMatrix export: industry rank is given only for industries with at least 3 stocks (unchanged rule).
+- Industry names that differed only by spacing, case or punctuation are merged (Diamond & Jewellery was listed twice). sec-map.js is updated - upload it too.
