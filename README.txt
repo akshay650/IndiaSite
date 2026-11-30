@@ -160,3 +160,6 @@ What changed since the 26 Nov package:
 30 Nov 2026 build 20261130g (cache ay-viewer-v178)
 - TrendMatrix export: industry rank is given only for industries with at least 3 stocks (unchanged rule).
 - Industry names that differed only by spacing, case or punctuation are merged (Diamond & Jewellery was listed twice). sec-map.js is updated - upload it too.
+
+30 Nov 2026 build 20261130s (cache ay-viewer-v187)
+- Data refreshed from the output file built 30 Nov 10:08 IST: stocks, funds, world and Global X all as of 27 Nov 2026 (funds were 26 Nov, world and Global X 25 Nov).
