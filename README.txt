@@ -161,5 +161,13 @@ What changed since the 26 Nov package:
 - TrendMatrix export: industry rank is given only for industries with at least 3 stocks (unchanged rule).
 - Industry names that differed only by spacing, case or punctuation are merged (Diamond & Jewellery was listed twice). sec-map.js is updated - upload it too.
 
-30 Nov 2026 build 20261130u (cache ay-viewer-v189)
-- Data refreshed from the output file built 30 Nov 10:08 IST: stocks, funds, world and Global X all as of 27 Nov 2026 (funds were 26 Nov, world and Global X 25 Nov).
+1 Dec 2026 build 20261201l (cache ay-viewer-v203), data to 30 Nov 2026
+Upload index.html, app.html, sw.js, trend-states.json and sec-map.js together (manifest.json and saf-screens.js are unchanged copies).
+- Data: stocks, funds, world and Global X all to 30 Nov 2026 (output file built 1 Dec 10:38 IST).
+- Dashboard tiles: Fresh uptrends, Fresh retriggers, Fresh downtrends (phone drops the In uptrend tile); each shows how many are from the watchlist.
+- Ticker: fresh uptrends with % since change, flag and days / weeks since the change.
+- Pre-Close: a star marks stocks that are in the watchlist.
+- Ratio Charts (desktop, stocks): Sectors and Industries, an equal-weight average of the members (at least 3 with prices for the period).
+- Search: the last 5 searches are remembered on the device, separately for Stocks, Funds, World and Global X.
+- Watchlist: the whole Matrix / Table switch is clickable now.
+- Weekly trend marks dated on the last session of a short week are no longer dropped.
