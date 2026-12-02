@@ -203,3 +203,8 @@ Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, m
 Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
 - iPhone installed web app: the ticker at the top was blurred. iOS 26 treats anything fixed or sticky at the top of the page as a toolbar and blurs the page just below it. On touch devices the fixed cover over the status-bar strip is removed, and the floating summary pill only exists after the page has been scrolled, so nothing sits at the top edge while the ticker is on screen.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+2 Dec 2026 build 20261202g (cache ay-viewer-v212)
+Upload index.html, app.html, sw.js and trend-states.json together.
+- iPhone installed web app on iOS 26 / 27: the status bar is now an ordinary solid bar ("black" instead of "black-translucent"), so the page sits below it and nothing of the page lies under the bar for iOS to blur.
+- iOS reads this setting only when the web app is added to the Home Screen: delete the Alphayantra icon and add it again from Safari (Share > Add to Home Screen) after uploading.
