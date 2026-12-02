@@ -208,3 +208,15 @@ Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, m
 Upload index.html, app.html, sw.js and trend-states.json together.
 - iPhone installed web app on iOS 26 / 27: the status bar is now an ordinary solid bar ("black" instead of "black-translucent"), so the page sits below it and nothing of the page lies under the bar for iOS to blur.
 - iOS reads this setting only when the web app is added to the Home Screen: delete the Alphayantra icon and add it again from Safari (Share > Add to Home Screen) after uploading.
+
+2 Dec 2026 build 20261202h (cache ay-viewer-v213), stocks to 2 Dec 2026; funds, world and Global X to 1 Dec 2026
+Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Data is from the new Exporter, so retriggers follow the corrected rule (a pivot confirmed and crossed on the same session or week fires).
+- Dashboard: the fresh uptrends table is removed. Strategic Alpha Framework is on the left and the watchlist on the right (phone: SAF full width, watchlist below). SAF shows "25 leaders by momentum" in small text, no rank numbers; on phone all 25 scroll inside the tile after ten rows.
+- Names are the same everywhere: Uptrend starts, Retriggers, Downtrend starts.
+- The share of stocks in uptrend is no longer shown for any sector, industry or category.
+- Loaded date: shown at the top of the dashboard on every layout, and in the ticker strip on desktop and landscape.
+- Phone: solid bottom bar; the SHORT / LONG switch sits at the right end of the ticker strip; slimmer top block; smaller ticker text.
+- TrendMatrix, Screeners and Rotation: one legend line or column headings; clipped labels fixed.
+- Search: after picking a result the search box closes; recent searches show only when the empty box is clicked afresh.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
