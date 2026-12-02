@@ -198,3 +198,8 @@ Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, m
 - Ticker: the edge fade no longer uses a mask over the moving text.
 - Pre-Close: "Retriggers forming" also counts a pivot that is confirmed and crossed on the same session (same rule as the new Exporter).
 - Data is unchanged from build 20261202d. The trend marks in this build are still from the old retrigger rule; they change after the next export with the new Exporter.
+
+2 Dec 2026 build 20261202f (cache ay-viewer-v211), all four universes to 1 Dec 2026
+Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- iPhone installed web app: the ticker at the top was blurred. iOS 26 treats anything fixed or sticky at the top of the page as a toolbar and blurs the page just below it. On touch devices the fixed cover over the status-bar strip is removed, and the floating summary pill only exists after the page has been scrolled, so nothing sits at the top edge while the ticker is on screen.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
