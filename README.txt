@@ -191,3 +191,10 @@ Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, m
 Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
 - Data only: output file built 2 Dec 14:04 IST. Stocks are still to 1 Dec 2026; funds, world and Global X move from 30 Nov to 1 Dec 2026.
 - The app itself is the same as build 20261202c.
+
+2 Dec 2026 build 20261202e (cache ay-viewer-v210), all four universes to 1 Dec 2026
+Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- iPhone: the page now starts below the whole status-bar strip, so the moving ticker is no longer under the blur iOS puts on that strip.
+- Ticker: the edge fade no longer uses a mask over the moving text.
+- Pre-Close: "Retriggers forming" also counts a pivot that is confirmed and crossed on the same session (same rule as the new Exporter).
+- Data is unchanged from build 20261202d. The trend marks in this build are still from the old retrigger rule; they change after the next export with the new Exporter.
