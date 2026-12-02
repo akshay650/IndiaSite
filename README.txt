@@ -161,13 +161,33 @@ What changed since the 26 Nov package:
 - TrendMatrix export: industry rank is given only for industries with at least 3 stocks (unchanged rule).
 - Industry names that differed only by spacing, case or punctuation are merged (Diamond & Jewellery was listed twice). sec-map.js is updated - upload it too.
 
-1 Dec 2026 build 20261201l (cache ay-viewer-v203), data to 30 Nov 2026
+2 Dec 2026 build 20261202b (cache ay-viewer-v207), stocks to 1 Dec 2026
 Upload index.html, app.html, sw.js, trend-states.json and sec-map.js together (manifest.json and saf-screens.js are unchanged copies).
-- Data: stocks, funds, world and Global X all to 30 Nov 2026 (output file built 1 Dec 10:38 IST).
+- Data: stocks to 1 Dec 2026; funds, world and Global X to 30 Nov 2026 (output file built 1 Dec 17:52 IST).
 - Dashboard tiles: Fresh uptrends, Fresh retriggers, Fresh downtrends (phone drops the In uptrend tile); each shows how many are from the watchlist.
 - Ticker: fresh uptrends with % since change, flag and days / weeks since the change.
 - Pre-Close: a star marks stocks that are in the watchlist.
 - Ratio Charts (desktop, stocks): Sectors and Industries, an equal-weight average of the members (at least 3 with prices for the period).
-- Search: the last 5 searches are remembered on the device, separately for Stocks, Funds, World and Global X.
+- Search: the last 5 searches are remembered on the device, separately for Stocks, Funds, World and Global X; tapping one opens it (the list no longer closes or moves before the tap lands).
 - Watchlist: the whole Matrix / Table switch is clickable now.
 - Weekly trend marks dated on the last session of a short week are no longer dropped.
+
+2 Dec 2026 build 20261202c (cache ay-viewer-v208), stocks to 1 Dec 2026
+Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Data: unchanged dates (stocks to 1 Dec 2026; funds, world and Global X to 30 Nov 2026).
+- Dashboard (stocks), all layouts: "In uptrend now" cards for the sectors and industries in uptrend, each with its own animated drawing.
+  Desktop and landscape: ten cards, 5 sectors + 5 industries by momentum (industries fill in when fewer than 5 sectors are in uptrend).
+  Phone: six cards (3 + 3, same rule). Desktop: pointing at a card shows its top 5 stocks; phone and landscape: a tap turns it over.
+  A stock line opens Analysis; anywhere else on the card opens the group in TrendMatrix. The daily-brief text is gone from phone and landscape.
+- TrendMatrix: when one sector or one industry is selected, its drawing plays (behind the table on desktop, in a strip on phone and landscape).
+- Tile arrows: Fresh uptrends opens TrendMatrix on U starts; Strategic Alpha Framework opens the SAF screens. The SAF mark sits behind the SAF card.
+- Analysis (stocks): a TradingView link beside the star.
+- Pre-Close: renamed "Trend changes in the making" (Uptrends / Retriggers / Downtrends forming).
+- Industries: "Enviromental Services" in the source sheet is merged into Environmental Services (6 stocks). The merge is done inside the app; sec-map.js is unchanged.
+- A sector or industry needs at least 3 stocks to be listed on the dashboard. The SAF screen list now opens above the preset and filter rows.
+- Fixes found in the full check: card backs for groups with no colour family (Miscellaneous, Other) were see-through; Screeners month labels overlapped when a month had one column; the Momentum heading on the Fresh uptrends / SAF tables ran into the next column.
+
+2 Dec 2026 build 20261202d (cache ay-viewer-v209), all four universes to 1 Dec 2026
+Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Data only: output file built 2 Dec 14:04 IST. Stocks are still to 1 Dec 2026; funds, world and Global X move from 30 Nov to 1 Dec 2026.
+- The app itself is the same as build 20261202c.
