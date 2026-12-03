@@ -220,3 +220,20 @@ Upload index.html, app.html, sw.js and trend-states.json together (sec-map.js, m
 - TrendMatrix, Screeners and Rotation: one legend line or column headings; clipped labels fixed.
 - Search: after picking a result the search box closes; recent searches show only when the empty box is clicked afresh.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+3 Dec 2026 build 20261203a (cache ay-viewer-v214), same data as 20261202h
+Upload index.html, app.html and sw.js (trend-states.json is unchanged).
+- Fix: the Rotation controls (Indices / Factor indices / Sectors / Industries, In uptrend / In downtrend, sort) could not be clicked on desktop and landscape and were missing on phone in build 20261202h. They work again on all three.
+- Phone: the SHORT / LONG switch is inside the bottom bar (always in reach); search is a smaller button at the bar's height; the bar highlight no longer moves when the switch is tapped.
+- Checked: every button, tab, switch and row on every tab, layout and universe can be reached by a click or tap.
+
+3 Dec 2026 build 20261203b (cache ay-viewer-v215), same data as 20261202h
+Upload index.html, app.html and sw.js (trend-states.json is unchanged).
+- Guide: a new tab that explains the app tab by tab, in tab order, with every flag and marker for SHORT and LONG. It follows the Stocks / Funds / World / Global X switch. Desktop: Guide tab. Phone: More. Landscape: Settings.
+- Dashboard: Theme flow, Market breadth and Longest uptrends are removed on every layout; the watchlist has its own tile; the heatmap stays.
+- TrendMatrix: on desktop, hovering a bar part shows when that uptrend or downtrend started (from full history), its retriggers and the % move, ongoing or completed. On phone and landscape the same details open with a tap and close with a tap elsewhere.
+- Charts: drag the price axis or the date axis to stretch or squeeze, drag the chart to move through time (with room after the latest bar), and use the reset button at bottom right to return to the default view. Click one day, then a later day, to see the % move between them. Hovering a day shows its date and price.
+- The chart button in Analysis uses a plain chart icon.
+- Analysis peers: when no other stock shares the industry, peers come from the same sector.
+- Desktop: SHORT and LONG show "daily" and "weekly" under them; the tabs are spaced so all ten fit on common laptop widths.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
