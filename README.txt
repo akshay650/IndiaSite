@@ -237,3 +237,10 @@ Upload index.html, app.html and sw.js (trend-states.json is unchanged).
 - Analysis peers: when no other stock shares the industry, peers come from the same sector.
 - Desktop: SHORT and LONG show "daily" and "weekly" under them; the tabs are spaced so all ten fit on common laptop widths.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+3 Dec 2026 build 20261203c (cache ay-viewer-v216), same data as 20261202h
+Upload index.html, app.html and sw.js (trend-states.json is unchanged).
+- Pre-Close: a stock opened from the Pre-Close tab gets the previous / next bar in Analysis (like TrendMatrix), stepping through Uptrends forming, Retriggers forming and Downtrends forming in the order shown. Tap "Pre-Close" in the bar to go back.
+- Those stocks show a large "Trend change forming" note with the change that is forming, the Pre-Close price, change and time, and that it is not final until the close. The price at the top shows the Pre-Close price, and the chart adds the Pre-Close day as a forming bar marked in amber.
+- Opening the same stock from anywhere else shows the normal view.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
