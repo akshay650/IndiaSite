@@ -244,3 +244,12 @@ Upload index.html, app.html and sw.js (trend-states.json is unchanged).
 - Those stocks show a large "Trend change forming" note with the change that is forming, the Pre-Close price, change and time, and that it is not final until the close. The price at the top shows the Pre-Close price, and the chart adds the Pre-Close day as a forming bar marked in amber.
 - Opening the same stock from anywhere else shows the normal view.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+4 Dec 2026 build 20261204a (cache ay-viewer-v217), data to 4 Dec 2026 (stocks) and 3 Dec 2026 (funds, World, Global X)
+Upload all four files: index.html, app.html, sw.js and trend-states.json (the data changed).
+- Dashboard, desktop, Stocks: "In uptrend now" is a spotlight. One sector or industry is shown big with its animation, its stocks sit beside it in a table (Price, 1D, MCap, In trend, Supp / res, Vs level, Since change), and the next ones play as smaller cards in a moving strip with "Next in 7s" and a timer on each card. It moves on every 9 seconds, holds while the pointer is over it, and has previous, pause and next. Phone and landscape keep the cards.
+- Stocks in each sector and industry on the dashboard are listed by momentum only (on every layout).
+- Dashboard leaders tile (Strategic Alpha Framework and Leaders) uses the TrendMatrix table columns on every layout.
+- Landscape table view (TrendMatrix and the leaders tile): a new column with the sector and the industry under it.
+- BSE 500143 now shows as AHB Capital everywhere (same code, new name).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
