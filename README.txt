@@ -253,3 +253,8 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json (the da
 - Landscape table view (TrendMatrix and the leaders tile): a new column with the sector and the industry under it.
 - BSE 500143 now shows as AHB Capital everywhere (same code, new name).
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+4 Dec 2026 build 20261204b (cache ay-viewer-v218), same 4 Dec data with market caps and names from the Complete Stocks sheet (Sheet2)
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Market cap and company name now always come from the Complete Stocks sheet. AHB Capital (500143) shows 453 cr, as in the sheet.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
