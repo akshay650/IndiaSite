@@ -258,3 +258,19 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json (the da
 Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Market cap and company name now always come from the Complete Stocks sheet. AHB Capital (500143) shows 453 cr, as in the sheet.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+6 Dec 2026 build 20261206a (cache ay-viewer-v219), data to 4 Dec 2026 for Stocks, Funds and World; Global X to 3 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json (the data changed).
+- Screeners, desktop and landscape: a Price column on every row (NAV for Funds). Phone is unchanged.
+- Funds and World now run to 4 Dec. Global X stays at 3 Dec: the 5 Dec export had lost the Global X categories, so that part was not used.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+6 Dec 2026 build 20261206b (cache ay-viewer-v220), same data as 20261206a: Stocks, Funds and World to 4 Dec 2026, Global X to 3 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- No change to the viewer itself since 20261206a; rebuilt so it matches Exporter build "6 Dec 2026 b".
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+6 Dec 2026 build 20261206c (cache ay-viewer-v221), data to 4 Dec 2026 for all four universes
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Global X now runs to 4 Dec with its 22 categories, computed from the World Markets sheet by Exporter build "6 Dec 2026 b".
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
