@@ -274,3 +274,10 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Global X now runs to 4 Dec with its 22 categories, computed from the World Markets sheet by Exporter build "6 Dec 2026 b".
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+7 Dec 2026 build 20261207a (cache ay-viewer-v222), data to 4 Dec 2026 for all four universes
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Phone dashboard: "In uptrend now" is one big card with its animation, its top five stocks under it, and Before / Next cards with the timer, in the same space the six cards took. A small Sectors / Industries switch sits on the card.
+- Landscape dashboard: the same, with the big card on the left and the stocks table on the right; the Daily Brief is one line (about a quarter of its earlier height).
+- Desktop is unchanged. The Model Portfolio page is in the Exporter only and is not part of the website.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
