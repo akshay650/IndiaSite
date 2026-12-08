@@ -281,3 +281,11 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Landscape dashboard: the same, with the big card on the left and the stocks table on the right; the Daily Brief is one line (about a quarter of its earlier height).
 - Desktop is unchanged. The Model Portfolio page is in the Exporter only and is not part of the website.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+8 Dec 2026 build 20261208a (cache ay-viewer-v223), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Phone and landscape tables show In trend (the up / down days chip) where Vs level was; desktop keeps Vs level.
+- Screeners: a small Table switch at the right end of the months row. The columns up to the dots stay in place; On swaps the dots for more columns, in the screener's own order.
+- Funds only: support, resistance and the distance from that level are no longer shown anywhere (tables, Analysis chart and panel, Guide). The funds tables carry a 1D (SHORT) / 1W (LONG) change column on desktop and landscape.
+- In trend chip: a change on the latest date now reads 0D; one from the day before reads 1D.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
