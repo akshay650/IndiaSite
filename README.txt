@@ -289,3 +289,11 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Funds only: support, resistance and the distance from that level are no longer shown anywhere (tables, Analysis chart and panel, Guide). The funds tables carry a 1D (SHORT) / 1W (LONG) change column on desktop and landscape.
 - In trend chip: a change on the latest date now reads 0D; one from the day before reads 1D.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+9 Dec 2026 build 20261209a (cache ay-viewer-v224), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Analysis, next to the symbol: the date the current trend began and the % since that change (for example "UPTREND since 3 Dec 2026 -2.7% since change"). The session count is gone.
+- Analysis chart: when the uptrend-start line and the support or resistance line are close, the lower line's label sits under its line, so the two no longer print on top of each other.
+- A stock opened from Pre-Close: the large "Trend change forming" block is now one slim strip that says what is forming, that it is not final, and the close it needs ("Needs a close above 647.20 to confirm"; below for a downtrend start). The header's trend chip is dropped there, and on phone and landscape the chart ends above the bars at the bottom.
+- Nothing leaves the screen on phone or landscape: the Analysis blocks are capped at the screen width.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
