@@ -297,3 +297,9 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - A stock opened from Pre-Close: the large "Trend change forming" block is now one slim strip that says what is forming, that it is not final, and the close it needs ("Needs a close above 647.20 to confirm"; below for a downtrend start). The header's trend chip is dropped there, and on phone and landscape the chart ends above the bars at the bottom.
 - Nothing leaves the screen on phone or landscape: the Analysis blocks are capped at the screen width.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+9 Dec 2026 build 20261209b (cache ay-viewer-v225), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Pre-Close: a retrigger is shown as forming only on a level that formed after the uptrend began. A level from before the uptrend start no longer counts.
+- Past retrigger marks on the charts follow the same rule from the next output CSV exported with Exporter build 9 Dec 2026 b.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
