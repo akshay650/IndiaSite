@@ -303,3 +303,23 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Pre-Close: a retrigger is shown as forming only on a level that formed after the uptrend began. A level from before the uptrend start no longer counts.
 - Past retrigger marks on the charts follow the same rule from the next output CSV exported with Exporter build 9 Dec 2026 b.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+10 Dec 2026 build 20261210a (cache ay-viewer-v226), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Filters keep their place. In Screeners and TrendMatrix the search box, the dropdowns, the preset chips, Clear and Export no longer change size or move when a filter is picked. Clear holds its spot and only shows once a filter is set.
+- TrendMatrix: the sector / industry heading now sits under the filter controls, right above the list, instead of pushing the controls down.
+- Charts: hovering (or touching) shows the date and price at the foot of the hover line, on the date axis.
+- Funds search: the suggestions show the whole fund name (it wraps instead of being cut) with the category under it; the list is wider on desktop. Same in the Watchlist add box.
+- Trend start date: Rotation shows a Since column with the date the uptrend or downtrend began (desktop and landscape). The Dashboard shows the date next to the sessions / weeks on all screen sizes.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+10 Dec 2026 build 20261210b (cache ay-viewer-v227), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Stock charts (Analysis): a small flag button beside the 1Y / 2Y / ALL buttons. Click it and every day the stock was in the screener is marked with a light dotted line (every week in LONG). Click again to hide them. The choice is remembered.
+- The screener history from 2023 to 8 Dec 2026 is built into the page (daily and weekly). Newer days come from the output CSV as before.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+11 Dec 2026 build 20261211a (cache ay-viewer-v228), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- No change to the website screens in this build. It goes with Exporter build 11 Dec 2026, which lists stocks that have no sector or industry.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
