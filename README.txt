@@ -323,3 +323,8 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - No change to the website screens in this build. It goes with Exporter build 11 Dec 2026, which lists stocks that have no sector or industry.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+11 Dec 2026 build 20261211b (cache ay-viewer-v229), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- No change to the website screens. It goes with Exporter build 11 Dec 2026 b (Modern Insulators, Uday Jewellery, Ennature Bio Pharma, Cospower Engineering and Quick Heal now have a sector and industry; they reach the website through the output CSV).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
