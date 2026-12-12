@@ -340,3 +340,17 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Seven screens have no stock left after that and are not listed: Above 200 DEMA, Interesting SME Companies, Low Equity Low Free Float Rounding Bottom, Magic Formula, Nanocap Multibaggers, Penny Stocks Rounding Bottom, Undervalued Rounding Bottom.
 - It goes with Exporter build 12 Dec 2026 and the SAF sheet file "SAF Sheet 12 Dec 2026.csv".
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+12 Dec 2026 build 20261212b (cache ay-viewer-v232), stocks to 11 Dec 2026; funds to 10 Dec 2026; world and Global X to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Built from the Alphayantra Output of 12 Dec 2026 6:39 AM (2,276 stocks), made with Exporter build 12 Dec 2026 and the new SAF sheet.
+- Strategic Alpha screens are the 12 Dec ones (only stocks in the RS rating file; Deep Value Holdings unchanged).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+12 Dec 2026 build 20261212c (cache ay-viewer-v233), stocks, funds, world and Global X all to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Built from the Alphayantra Output of 12 Dec 2026 7:30 PM (2,276 stocks; funds now to 11 Dec).
+- Funds, World and Global X dashboards now have the same "In uptrend now" board as Stocks, each category, region and theme with its own animated drawing. With nothing in uptrend the plain tile shows (0 in uptrend, None right now).
+- Overlaps fixed: an open sort or filter list is no longer drawn over by the search box and filters below it; the day count in a Matrix bar no longer sits under a retrigger diamond or uptrend-start line; the top search list is no longer hidden on the Watchlist tab.
+- It goes with Exporter build 12 Dec 2026 · b.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
