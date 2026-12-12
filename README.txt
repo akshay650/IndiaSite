@@ -328,3 +328,15 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - No change to the website screens. It goes with Exporter build 11 Dec 2026 b (Modern Insulators, Uday Jewellery, Ennature Bio Pharma, Cospower Engineering and Quick Heal now have a sector and industry; they reach the website through the output CSV).
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+11 Dec 2026 build 20261211c (cache ay-viewer-v230), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- No change to the website screens. It goes with Exporter build 11 Dec 2026 c, where idle cash in the Model Portfolio earns 6.5% a year, credited for every calendar day.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+12 Dec 2026 build 20261212a (cache ay-viewer-v231), stocks to 7 Dec 2026; funds, world and Global X to 4 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Strategic Alpha screens rebuilt from the 12 Dec screener exports. Every screen now keeps only stocks that are in the RS rating file (1,067 stocks). Deep Value Holdings is unchanged.
+- Seven screens have no stock left after that and are not listed: Above 200 DEMA, Interesting SME Companies, Low Equity Low Free Float Rounding Bottom, Magic Formula, Nanocap Multibaggers, Penny Stocks Rounding Bottom, Undervalued Rounding Bottom.
+- It goes with Exporter build 12 Dec 2026 and the SAF sheet file "SAF Sheet 12 Dec 2026.csv".
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
