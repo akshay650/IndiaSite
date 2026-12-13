@@ -362,3 +362,20 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Phone only: the bottom bar folds into one Home circle while scrolling; it opens again on tapping the circle or on pulling further at the top or bottom of the page.
 - Desktop and landscape are unchanged.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+13 Dec 2026 build 20261213b (cache ay-viewer-v235), stocks, funds, world and Global X all to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Same data as 20261213a.
+- Phone search page with the keyboard up: the page is now fitted to the part of the screen above the keyboard, so the results stay in view. The big "Search" title hides while the keyboard is up; Home, the search field and the mic sit just above the keyboard.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+13 Dec 2026 build 20261213c (cache ay-viewer-v236), stocks, funds, world and Global X all to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Same data as 20261213a / b. Speed build for the phone.
+- Fault in 20261213b fixed: with the keyboard up on the search page the app kept working without pause, which made everything lag. It is now idle there.
+- Typing in search: the letter shows at once and the results follow; the page behind the search page is not drawn while it is open.
+- Dashboard: no continuous re-layout while idle; a card change no longer redraws the whole board for 1.4 s; timer ring, moving parts of the drawings and the pulsing dot now run without redrawing the page.
+- Phone and landscape only: card comes in with a short fade (no blur), colour glow behind the board is still, stocks table is plain (not frosted), the two small Before / Next tiles show their drawing without motion. Drawings pause while a finger is on the screen and when off screen.
+- Parts of the dashboard that only show on desktop are no longer built on phone and landscape.
+- Desktop looks and behaves as before.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
