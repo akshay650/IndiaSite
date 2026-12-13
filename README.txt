@@ -354,3 +354,11 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Overlaps fixed: an open sort or filter list is no longer drawn over by the search box and filters below it; the day count in a Matrix bar no longer sits under a retrigger diamond or uptrend-start line; the top search list is no longer hidden on the Watchlist tab.
 - It goes with Exporter build 12 Dec 2026 · b.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+13 Dec 2026 build 20261213a (cache ay-viewer-v234), stocks, funds, world and Global X all to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Same data as 20261212c (Alphayantra Output of 12 Dec 2026 7:30 PM, 2,276 stocks).
+- Phone only: tapping search opens a Search page (last 5 searches as chips with Clear all, a Go to list, market switch, Home circle + search field + mic at the bottom). Typing shows results on the same page.
+- Phone only: the bottom bar folds into one Home circle while scrolling; it opens again on tapping the circle or on pulling further at the top or bottom of the page.
+- Desktop and landscape are unchanged.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
