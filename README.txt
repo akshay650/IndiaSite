@@ -379,3 +379,17 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Parts of the dashboard that only show on desktop are no longer built on phone and landscape.
 - Desktop looks and behaves as before.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+14 Dec 2026 build 20261214a (cache ay-viewer-v237), stocks, funds, world and Global X all to 11 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Recent-IPO engine restored. On 12 Dec the RECENTLY LISTED and POST IPO master lists were cut to the RS rating file, and those two lists decide which stocks run on the fast engine for young listings (SMA 5/9, RS 21, pivot 4/4, 22-bar warm-up, hand-over from session 120). 153 recent listings were therefore on the standard engine or had no trend. Their SHORT trends are recalculated here with the Exporter's own engine on the 12 Dec 7:30 PM prices; everything else in that export is unchanged.
+- 61 of them had no trend and now show one (23 uptrend, 38 downtrend); CORDELIA is now in uptrend and MILKYMIST in downtrend. 11 Dec downtrend starts: 18 (was 14).
+- Pre-Close now runs the same recent-IPO engine, so young listings are no longer left out of it.
+- SAF screens on screen are unchanged (still RS stocks only).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+14 Dec 2026 build 20261214b (cache ay-viewer-v238), stock prices, funds, world and Global X to 11 Dec 2026; daily screener to 14 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Built from Alphayantra Output of 14 Dec 2026 1:37 PM (Exporter build 14 Dec 2026): daily screener now includes 14 Dec, two fund NAVs and the sector map updated. Stock prices and stock trends in it are the same as the 12 Dec 7:30 PM export.
+- That export was still made with the old SAF sheet (RECENTLY LISTED 28, POST IPO master 103, no RS list), so the recent-IPO engine pool was the small one again. The same correction as in 20261214a is applied here: the 153 recent listings' SHORT trends come from the Exporter's own engine run with the full lists.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
