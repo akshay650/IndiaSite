@@ -393,3 +393,30 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Built from Alphayantra Output of 14 Dec 2026 1:37 PM (Exporter build 14 Dec 2026): daily screener now includes 14 Dec, two fund NAVs and the sector map updated. Stock prices and stock trends in it are the same as the 12 Dec 7:30 PM export.
 - That export was still made with the old SAF sheet (RECENTLY LISTED 28, POST IPO master 103, no RS list), so the recent-IPO engine pool was the small one again. The same correction as in 20261214a is applied here: the 153 recent listings' SHORT trends come from the Exporter's own engine run with the full lists.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+16 Dec 2026 build 20261216a (cache ay-viewer-v239), stocks to 15 Dec 2026; funds, world and Global X to 14 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Built from Alphayantra Output of 15 Dec 2026 7:57 PM (Exporter build 15 Dec 2026). That export was still made with the old SAF sheet, so the recent-IPO correction is applied again (the 153 recent listings' SHORT trends).
+- Daily screener: every session shown (5 Aug to 15 Dec 2026, 90 sessions) is exactly the list in the backtest file "Backtest Strong Stocks Breakout" given on 16 Dec. The screener sheet's lists for those days are no longer used. In Screener flags, the Screeners tab and the chart screener marks all follow it. 8 Nov 2026 (Sunday session) is in the backtest file but not in the price sheet, so it is not shown.
+- An export made with Exporter 16 Dec 2026 (20261216a) or later carries the same lists. An export from an older Exporter still carries the screener sheet's lists.
+- Sector "Electicals" corrected to Electricals, DHOOTTRANS under Electricals / Cable, Modern Insulators (515008) added.
+- Screen changes of 15 Dec are in this build: column headings stay frozen on phone and landscape lists; the phone bottom bar always stays as the full bar; charts measure a move only while you hold and drag; the chart screener flag starts off; headings are back on every dashboard list.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+16 Dec 2026 build 20261216b (cache ay-viewer-v240), stocks to 15 Dec 2026; funds, world and Global X to 14 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261216a, plus the recent-listing logic for every stock with less than 6 months of prices.
+- Before, a stock got the recent-listing logic (SHORT) only if the SAF sheet listed it. Now every stock with fewer than 126 sessions of closes gets it from the prices themselves, whatever the SAF sheet holds. 18 young stocks that no list had are now on it.
+- A stock that passes 6 months is handed over by the 120-session rule; it is not recalculated on the standard logic alone.
+- The 122 stocks under 6 months: 33 in uptrend, 49 in downtrend, 40 with no trend yet (your 7:57 PM export had 12, 8 and 102).
+- Pre-Close uses the same pool; the export now carries it.
+- An export made with Exporter 16 Dec 2026 (20261216b) or later gives these trends on its own, with the SAF sheet as it is. LONG is unchanged.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+18 Dec 2026 build 20261218a (cache ay-viewer-v241), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Built from Alphayantra Output of 16 Dec 2026 11:49 AM (Exporter build 20261216b). The recent-listing logic and the backtest screener lists are already in that export; the SAF screens are the 14 Dec SAF lists.
+- Dashboard (stocks): "In uptrend now" has a third tab, Indices: the 57 major indices (no factor indices), each with its own animation. Sectoral and thematic indices use the animation of the sector or industry they track; 22 were drawn new.
+- LONG speaks in weeks everywhere: in-trend ages read like 33W (lists, matrix strips, hover text, Analysis, Rotation, Ratio Charts). While this week's close is not in yet, weeks are counted to the last completed week, the brief reads "Week ended <date>" and that week's changes are tagged "last week". Prices and % changes in LONG still run to the latest day.
+- Rotation: "Min 3 stocks" is on Sectors as well as Industries (stocks only), on by default.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
