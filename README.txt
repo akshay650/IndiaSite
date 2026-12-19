@@ -420,3 +420,17 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - LONG speaks in weeks everywhere: in-trend ages read like 33W (lists, matrix strips, hover text, Analysis, Rotation, Ratio Charts). While this week's close is not in yet, weeks are counted to the last completed week, the brief reads "Week ended <date>" and that week's changes are tagged "last week". Prices and % changes in LONG still run to the latest day.
 - Rotation: "Min 3 stocks" is on Sectors as well as Industries (stocks only), on by default.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+18 Dec 2026 build 20261218b (cache ay-viewer-v242), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261218a (Indices tab on the stocks dashboard, LONG in weeks, Min 3 stocks on Sectors).
+- Market cap: exports made between 16 Dec evening and 18 Dec carry no market cap for any stock (an Exporter fault once the new stocks sheet was in use, fixed in Exporter 20261218a). When the site loads such an export, or already has it saved on the device, each stock now keeps the market cap built into these files (as of 15 Dec 2026), so the market cap column, the cap filters and the SAF leaders are not left empty. An export that carries market caps is used as it is.
+- The Breadth figures that depend on market cap are worked out when an export is read, so for those older exports they stay as they are until an export from Exporter 20261218a is in the output sheet.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+19 Dec 2026 build 20261219a (cache ay-viewer-v243), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261218b.
+- Screeners, SAF (desktop only): two more filters on the line of the SAF dropdown. RS Rating: above 70, above 80, above 90. RSI above: 50, 60, 70, 80, 90 (press the selected one again to turn it off). Clear resets both. Phone and landscape are unchanged.
+- Both are worked out in the browser from the price history of whichever data the site is showing (the built-in data or the export in the output sheet), the first time the SAF screener is opened on a desktop.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
