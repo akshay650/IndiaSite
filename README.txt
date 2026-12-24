@@ -434,3 +434,28 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Screeners, SAF (desktop only): two more filters on the line of the SAF dropdown. RS Rating: above 70, above 80, above 90. RSI above: 50, 60, 70, 80, 90 (press the selected one again to turn it off). Clear resets both. Phone and landscape are unchanged.
 - Both are worked out in the browser from the price history of whichever data the site is showing (the built-in data or the export in the output sheet), the first time the SAF screener is opened on a desktop.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+24 Dec 2026 build 20261224a (cache ay-viewer-v244), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261219a.
+- Week end before a Friday holiday: when Friday is a market holiday, Thursday is now taken as the week's last trading day, so LONG (weekly) runs to that week instead of stopping at the week before. Thu 24 Dec 2026 closes the week because Fri 25 Dec 2026 is a holiday. Fridays covered: NSE 2 Oct 2026, 25 Dec 2026, 26 Mar 2027, 29 Oct 2027; for world and Global X the NYSE ones (25 Dec 2026, 1 Jan 2027, 26 Mar 2027, 18 Jun 2027, 24 Dec 2027).
+- Screeners, SAF: the RS Rating and RSI filters are also in landscape, on the line of the SAF dropdown.
+- TrendMatrix and Watchlist (desktop, stocks): RS Rating, RSI above, Export, sort and Matrix/Table are held at the right of the presets, on one line, at the same place in SHORT and LONG. The preset labels shorten on narrower windows; below about 1430 px wide the right-hand group takes a second row. Export has a green outline and a download icon.
+- TrendMatrix for funds, world and Global X has no Export.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+24 Dec 2026 build 20261224b (cache ay-viewer-v245), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261224a.
+- Holiday calendar: the full list of exchange trading holidays is now built in, not only the Fridays. A week counts as complete on its last trading day: its Friday, or earlier when every weekday left up to Friday is a holiday.
+  NSE/BSE (stocks, funds, indices): 25 Dec 2026; in 2027: 26 Jan, 10 Mar, 22 Mar, 26 Mar, 14 Apr, 15 Apr, 19 Apr, 17 May, 16 Jun.
+  Fri 29 Oct 2027 (Diwali Laxmi Pujan) is treated as a working day because Muhurat trading is held that day, so that week ends on the 29th.
+  NYSE (world, Global X): 25 Dec 2026; in 2027: 1 Jan, 18 Jan, 15 Feb, 26 Mar, 31 May, 18 Jun, 5 Jul, 6 Sep, 25 Nov, 24 Dec.
+- Pre-Close: no countdown and no price pull on an NSE holiday; the LONG lists open on the week's last trading day by the calendar as well as by the "Weekly Close" mark in the sheet.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+24 Dec 2026 build 20261224c (cache ay-viewer-v246), stocks to 15 Dec 2026, daily screener to 16 Dec 2026; funds, world and Global X to 15 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json.
+- Everything in 20261224b.
+- World and Global X: the NYSE holiday list from the NYSE page is built in for 2026, 2027 and 2028 (2028: 17 Jan, 21 Feb, 14 Apr, 29 May, 19 Jun, 4 Jul, 4 Sep, 23 Nov, 25 Dec; no New Year's Day holiday in 2028).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
