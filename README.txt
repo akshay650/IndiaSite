@@ -459,3 +459,11 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json.
 - Everything in 20261224b.
 - World and Global X: the NYSE holiday list from the NYSE page is built in for 2026, 2027 and 2028 (2028: 17 Jan, 21 Feb, 14 Apr, 29 May, 19 Jun, 4 Jul, 4 Sep, 23 Nov, 25 Dec; no New Year's Day holiday in 2028).
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+28 Dec 2026 build 20261228a (cache ay-viewer-v247), stocks, funds, world and Global X to 24 Dec 2026; daily screener to 28 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Built from Alphayantra Output of 28 Dec 2026 11:04 AM (Exporter build 27 Dec 2026, which takes Deep Value Holdings from the SAF sheet; this export carries the 20-stock list of 19 Dec).
+- Rotation: no momentum % is shown. Each row keeps the momentum bar, without the number. The dashboard rotation card is the same.
+- Ratio Charts: the momentum figure is gone from the header; the ranked list shows a bar in place of the number (green above zero, red below).
+- It goes with Exporter build 28 Dec 2026.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
