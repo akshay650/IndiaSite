@@ -467,3 +467,13 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-ma
 - Ratio Charts: the momentum figure is gone from the header; the ranked list shows a bar in place of the number (green above zero, red below).
 - It goes with Exporter build 28 Dec 2026.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+28 Dec 2026 build 20261228b (cache ay-viewer-v248), stocks, funds, world and Global X to 24 Dec 2026; daily screener to 28 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Built from Alphayantra Output of 28 Dec 2026 11:04 AM.
+- Aligned: a blue mark beside a stock when the stock, its industry and its sector are in uptrend, on daily and weekly. A switch beside In screener lists only these, the Analysis trend card shows the four parts, and the legends carry the mark.
+- Uptrend only: every sector, industry and index dropdown has a second entry (Uptrend sectors only, Uptrend industries only, Uptrend indices only) in TrendMatrix, Watchlist, SAF screens and Screeners. Funds, World and Global X have the same for categories, regions and themes.
+- Rotation: the In downtrend list is sorted strongest momentum first.
+- Analysis chart, light theme: the in-screener lines shown by the flag button are dark amber and heavier so they can be seen.
+- It goes with Exporter build 28 Dec 2026 (20261228f).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
