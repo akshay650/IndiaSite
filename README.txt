@@ -477,3 +477,49 @@ Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-ma
 - Analysis chart, light theme: the in-screener lines shown by the flag button are dark amber and heavier so they can be seen.
 - It goes with Exporter build 28 Dec 2026 (20261228f).
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+28 Dec 2026 build 20261228c (cache ay-viewer-v249), stocks, funds, world and Global X to 24 Dec 2026; daily screener to 28 Dec 2026
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Built from Alphayantra Output of 28 Dec 2026 11:04 AM, with the bearish engulfing rows (be|meta, be#0 to be#5) that Exporter 20261228g writes, found on the Open tab of the ADX High Low sheet as read on 28 Dec 2026 (opens to 24 Dec 2026).
+- Bearish engulfing (LONG, stocks): the weeks now come from the Exporter, on opens read live at every export. The built-in opens stopped on 14 Oct 2026, so no week after that was found before.
+- With the Bearish engulfing filter on, every such week in the bar carries a red BE mark on its own week (TrendMatrix, Watchlist, SAF screens). Desktop: hover the mark for the week and its prices. Phone and landscape: tap it. Any other filter: the bar is as before.
+- Stock Analysis: the label reads Bearish engulfing, week ending and the date of the latest one.
+- TrendMatrix Excel export: highs and lows are read from the tabs named High and Low (ADX was wrong after 27 Nov 2026).
+- An export made with an older Exporter has no be rows; the viewer then falls back to the built-in opens. Export with Exporter 20261228g or later.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+29 Dec 2026 build 20261229a (cache ay-viewer-v250), built-in data: stocks, funds, world and Global X to 24 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- Analysis chart: the change beside the date reads 1D in SHORT and 1W in LONG. On 28 Dec 2026 SHORT showed the day's change with the label 1W, because the session came 4 days after the one before (25 Dec holiday and the weekend) and the chart took the bars for weekly. The same mistake made the empty space on the right of the chart run in weekly steps.
+- Every other chart (Ratio Charts, dashboard, Breadth) now reads daily or weekly from the usual spacing of its dates, not from the last gap.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+29 Dec 2026 build 20261229b (cache ay-viewer-v251), built-in data: stocks, funds, world and Global X to 24 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- An export from Exporter 20261229b can carry price adjustments the user confirmed there (splits, bonuses, consolidations): its closes are already adjusted. The viewer reads the row adj and puts the highs and lows of those stocks on the same scale for ADX in the TrendMatrix Excel export.
+- Analysis chart: the change beside the date reads 1D in SHORT and 1W in LONG (from 20261229a, which was not uploaded).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+29 Dec 2026 build 20261229c (cache ay-viewer-v252), built-in data: stocks, funds, world and Global X to 28 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+- New: full-screen chart for stocks. Open it from the expand button on the Analysis chart, or from the small chart mark on a stock row (desktop and landscape). It opens daily from SHORT and weekly from LONG, on 6 months daily or 2 years weekly; drag or pinch to see all the history. D / W switches the bars.
+- It shows the close as a line coloured by trend, the latest level (one line) and the U / D / retrigger marks. Indicators (the chart-line button) add up to 3 SMA and 3 EMA lines with any length, RSI, MACD, our momentum as bars, 52-week high and low, and in-screener days. The indicator set is saved on the device for all stocks.
+- Lines: a horizontal line or a trend line, with a magnet that snaps to closes. Tap a line to select it, drag to move it, the bin (or Delete) removes it. Lines are saved on the device per stock.
+- Changing stock: type a name anywhere in the chart, or use the search button. Desktop: the list on the right (the list you came from) and the up / down arrow keys. Phone and landscape: the stock name and D / W sit at the bottom; flick the name up or down for the next or previous stock, slide D / W sideways.
+- The momentum pane fills to 126 daily / 104 weekly bars after the next export from Exporter 20261229c; an older export carries 45 bars.
+- Analysis chart: the change beside the date reads 1D in SHORT and 1W in LONG (from 20261229a, which was not uploaded).
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+29 Dec 2026 build 20261229e (cache ay-viewer-v253), built-in data: stocks, funds, world and Global X to 28 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Full-screen chart, changes since 20261229c:
+- A press on the chart closes the Indicators window, the search and the other small windows.
+- Drag on the prices to squeeze or stretch the chart up and down; drag on the dates to do the same sideways. Double click or double tap on either puts it back.
+- Indicators are listed at the top left, one under another, on every layout. Desktop: a row under the mouse shows hide, settings and delete. Phone and landscape: tap a row (or an RSI / MACD / momentum title) and its edit window opens right there, with Delete, Hide and Done.
+- RSI has three lines: low 50, mid 80, high 90 (dashed), all editable. Momentum is a solid area. 52-week high and low are easier to see.
+- Hide all / Show all in the Indicators window. In-screener days are a flag button in the bar, not an indicator.
+- Autosave: the layout button opens a menu with Autosave On / Off (on by default). When it is off nothing is saved until Save is pressed; a Save button then shows beside the layout button.
+- A searched stock opens in the chart without being added to the list.
+- A first start shows RSI only. Light theme has its own colours.
+- Phone: the search button is gone from the bar; tap the stock name to search.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
