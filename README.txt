@@ -523,3 +523,45 @@ Full-screen chart, changes since 20261229c:
 - A first start shows RSI only. Light theme has its own colours.
 - Phone: the search button is gone from the bar; tap the stock name to search.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+30 Dec 2026 build 20261230q (cache ay-viewer-v254), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261229e:
+TRADEBOOK (new; desktop only; Watchlist > Tradebook, beside Watchlist and Portfolio)
+- Import your own trade file and see XIRR, Nifty 50, Nifty 500, total gain, opening and closing valuation, total investment, total withdrawal and total income, with the holdings below. The file is read in the browser: nothing is uploaded and nothing is added to the export. Only the trades are kept, in this browser.
+- Files read as they are: Zerodha, Upstox, IIFL, Dhan and 5paisa trade files, Angel One mutual fund statement, MProfit transaction export. Any other: Download sample, fill it in and import that.
+- Period: All to date, All to custom date, Financial year (1 April to 31 March), Year, Month, Custom. What is held when a period starts is valued at the last close before it.
+- The triangle on the right lists what needs a look: a stock we have no price for (type the price for that day), shares sold beyond what the file bought, splits and bonuses that were read, dividends where the tax is not clear.
+- MProfit exports are worked out the way MProfit's Performance Snapshot is: every purchase and sale counts on its day, dividends before tax, a sale beyond the holding counts in full and later purchases cover it.
+RATIO CHARTS (desktop)
+- UP / DOWN / ALL in the top right corner of the Momentum rank box: UP lists every name in an uptrend against the base index, DOWN every name in a downtrend, ALL is the list as before.
+FULL-SCREEN CHART
+- Price move on every layout: the ruler button, Shift + drag with a mouse, or press and hold then drag on touch. The band shows the change, the days or weeks, and the two prices.
+- A stock opened from Pre-Close shows the Pre-Close price as its last bar (marked PRECLOSE), and SMA, EMA, RSI, MACD and the 52-week lines are worked out with it.
+- Phone: company name, in-screener flag and dark / light switch at the top; at the bottom back, the stock symbol (tap to search, drag for the wheel of the list), D / W beside it (tap to switch), the bin while a line is selected, Indicators, and one Drawing tools button that opens trend line, horizontal line, price move and magnet. Autosave and Save are inside the Indicators window.
+- Phone and landscape: tap an indicator on the chart for hide, settings and delete on that row. Landscape shows the full company name on the chart's top line.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231a (cache ay-viewer-v255), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261230q:
+TRADEBOOK (desktop)
+- The triangle now names the day of every price it asks for: each row says "close of <day>". The day is the last trading day on or before the day the calculation needs, for example 30 Oct 2026 for a period that starts on 1 Nov 2026. The same for an entry price of shares sold beyond what the file bought.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231b (cache ay-viewer-v256), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231a:
+BREADTH (stocks; desktop, phone and landscape)
+- A switch beside the title: Breadth (the page as before) and Breakout count (new).
+- Breakout count: the Deployment line (100% of capital, 50% of capital, or Consider exiting weak positions, no new entries or adds), the number of stocks in the weekly screener, and a chart of the index closes over the weekly count. Every part has its own on / off chip: Nifty 50, Nifty 500, MidSmall 400, Smallcap 250, Microcap 250, Count, Smoothed, Lines. Period: 1Y, 3Y, All. Point at the chart (or press on a phone) for that week's figures. The choices are kept in the browser.
+- Weekly history from March 2019 is built in; later weeks come from the loaded data. The running week is not shown until its weekly close is in. In the Pre-Close window of the week's last trading day, that week's count is shown with the Pre-Close Nifty 50; the other indices wait for their weekly closes.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231c (cache ay-viewer-v257), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231b:
+BREADTH > BREAKOUT COUNT
+- The chart moves like the stock chart. Drag it sideways to go back and forward in time. Drag the prices at the right of either part up or down to stretch or squeeze that part. Drag the dates to stretch or squeeze the time. Two fingers, or Ctrl + wheel, zoom; a sideways wheel moves it. A double click (double tap) on the prices or the dates puts that one back, on the chart everything; 1Y / 3Y / All also put it back.
+- A plain up-and-down wheel, or a finger moving up or down, still scrolls the page.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
