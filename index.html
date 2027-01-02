@@ -4,13 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
-<link rel="manifest" href="manifest.json">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="Alphayantra">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <title>AlphaYantra</title>
 <style>html,body{margin:0;background:#000}</style>
 <script>/**
@@ -2268,7 +2261,9 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}
 .ay .wrap{max-width:1880px;margin:0 auto;padding:0 clamp(20px,2.4vw,44px)}
 .ay .top{position:sticky;top:var(--sat,0px);z-index:30;background:var(--nav);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 .ay .topin{display:flex;align-items:center;gap:12px;height:56px}
-.ay .logo{font-family:'Inter Tight',Inter,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ay .logo{font-family:'Inter Tight',Inter,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.02em;display:flex;align-items:flex-end;gap:0;white-space:nowrap;line-height:1;color:var(--fg)}
+.ay .logo .lgm{flex:none;width:1.765em;height:1.765em;margin-bottom:-.06em}
+.ay .logo .lgm+span{margin-left:-.235em}
 .ay .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1 1 0;min-width:0}
 .ay .tab{height:36px;padding:0 10px;border-radius:9px;font-size:13px;font-weight:500;white-space:nowrap;color:var(--mut);transition:color .2s,background-color .2s}
 .ay .tab:hover{color:var(--fg)}.ay .tab[aria-current="page"]{color:var(--fg);background:var(--chip);font-weight:600}
@@ -4276,7 +4271,7 @@ body.ay-vv.ay-spg #ay-mic{top:calc(var(--spT) + 7px) !important;bottom:auto !imp
 <header class="top">
 <div class="wrap topin">
 <button class="logo" onClick="{{ goHome }}" aria-label="AlphaYantra dashboard">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 22 22" style="fill: none; stroke: var(--up); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M2 17 L8 10 L12 13 L20 4"></path><path d="M14 4 L20 4 L20 10"></path></svg>
+<svg class="lgm" aria-hidden="true" viewBox="0 0 120 120"><path d="M43 44 L9.65 101.68 L15.65 97.99 L22.08 93.69 L28.55 89.01 L34.81 84.12 L43 69.95 L45.75 74.7 L50.48 70.27 L55.39 65.44 Z M65 108 L80 108 L62.52 77.76 L57.74 81.84 L52.38 86.18 Z" style="fill: var(--fg)"></path><path d="M3.59 112.2 C37.1 98.35 73.04 70.71 108.85 23.1 L114.78 29.13 L111 6 L90.23 16.86 L98.21 17.13 C66.07 64.15 33.56 92.54 2.41 108.8 Z" style="fill: var(--up)"></path></svg>
 <span class="hp">AlphaYantra</span>
 </button>
 <nav class="tabs" aria-label="Sections" style="flex: 1 1 auto">
@@ -5826,7 +5821,7 @@ const xlsxBuild = (rows, widths) => { const col = (i) => { let t = ""; i++; whil
   let cdLen = 0; cd.forEach((x) => { cdLen += x.length; }); const eocd = new Uint8Array([].concat(u32(0x06054b50), u16(0), u16(0), u16(files.length), u16(files.length), u32(cdLen), u32(off), u16(0)));
   return new Blob(parts.concat(cd, [eocd]), { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }); };
 /* 6 Dec 2026: shown on the Exporter bar, and written into every export (meta.xp), so it is always clear which Exporter made a file */
-const XP_BUILD = "2 Jan 2027", XP_BUILD_ID = "20270102i";
+const XP_BUILD = "2 Jan 2027", XP_BUILD_ID = "20270102j";
 const XPMODE = (() => { try { return typeof window.__ayEngine === "function"; } catch (e) { return false; } })();
 const NOMFS = (() => { try { return !!window.__ayNoMfShort; } catch (e) { return false; } })();
 const NODEV = (() => { try { return !!window.__ayNoDev; } catch (e) { return false; } })();
@@ -6600,7 +6595,7 @@ class AyFsChart {
   clearMs() { if (!this.ms) return false; this.ms = null; this.draw(); return true; }
   first() { const D = this.D; let f = D.c.findIndex((x) => x != null); return f < 0 ? 0 : f; }
   reset() { const D = this.D; if (!D) return; const n = D.c.length, f = this.first(); /* the opening range is whole: 126 daily bars (6 months) or 104 weekly bars (2 years), with room on the right: 15% of the bars, 5 at least (2 Jan 2027, user: "you can leave some more buffer for full screen chart"; it was 7%) */ const b = Math.max(10, Math.min(D.defN, n - f)), pad = Math.max(5, b * 0.15); this.ys = 1; this.vn = b + pad; this.ve = n - 1 + pad; this.clampV(); this.draw(); }
-  /* 2 Jan 2027 (20270102i), user: "it should be using same buffer or same place even when we move to other chart it should save that so that charts look good and stay where user want to see them in what zoom level and all".
+  /* 2 Jan 2027 (20270102j), user: "it should be using same buffer or same place even when we move to other chart it should save that so that charts look good and stay where user want to see them in what zoom level and all".
      The view is three numbers: vn = bars across the chart, off = where its right edge is, counted from the last bar (above 0: room right of the last bar; below 0: scrolled back that many bars), ys = the price scale set on the price axis.
      note() hands them to the page (api.onView) when the user has moved the chart: wheel, drag, pinch, either axis. open() uses them for the next stock of the same timeframe (D and W each have their own), fitted to that stock's own history by clampV, which is never written back: a short history does not change what is kept. A double click on the chart goes back to the opening range and forgets the kept view of that timeframe. */
   setView(v) { this.SV = v && typeof v === "object" ? v : null; }
@@ -7578,7 +7573,7 @@ const ayMktNote = (T, U) => { const BL = (U && U.breadthL) || [], BD = (U && U.b
   if (T === "L") return wk;
   if (dl == null) return null;
   if (dl < 10) return ["Add to stocks showing strength", "Almost no stock is in a daily uptrend. Readings this low have been followed by a broad bounce."];
-  /* 10 to 30%: the daily reading gives no lead of its own, so the word is the weekly one. 14:46 (20270102i), user: "dont say something like follow the weekly when in daily that is not looking good jsut say what you want to say here": the word stands alone, and the line speaks of the uptrend without naming the weekly count */
+  /* 10 to 30%: the daily reading gives no lead of its own, so the word is the weekly one. 14:46 (20270102j), user: "dont say something like follow the weekly when in daily that is not looking good jsut say what you want to say here": the word stands alone, and the line speaks of the uptrend without naming the weekly count */
   if (dl < 30) { if (!wk) return null; const ln = wl < 20 ? "Very few stocks are in uptrend. Readings this low have been followed by broad gains." : wl < 30 ? (up ? "Few stocks are in uptrend, and the number is rising." : "Few stocks are in uptrend, and the number is still falling.") : !up ? "Stocks are leaving the uptrend." : wl >= 50 ? "Few stocks are rising day to day, though most are still in a longer uptrend." : "More stocks are joining the uptrend."; return [wk[0], ln]; }
   if (dl < 50) return ["Be cautious. Exit stocks showing weakness", "After readings like this most stocks have slipped over the next month."];
   return ["Stay invested in stocks showing strength", "Over half the stocks are in a daily uptrend."]; };
@@ -7848,7 +7843,7 @@ class Component extends DCLogic {
     const root = document.querySelector(".ay .fsov"), slot = root && root.querySelector(".fscv"); if (!slot) return;
     if (!this._fsHost) { this._fsHost = document.createElement("div"); this._fsHost.style.cssText = "position:absolute;left:0;top:0;right:0;bottom:0"; }
     if (this._fsHost.parentElement !== slot) { slot.appendChild(this._fsHost); if (this._fsc) this._fsc.size(); }
-    if (!this._fsc) { this._fsc = new AyFsChart(this._fsHost, { /* 2 Jan 2027 (20270102i): the zoom and the place the user left the chart at, for D and for W, go into the layout (L.view) and so from stock to stock and, saved like the rest of the layout, from visit to visit */ onView: (tf, v) => { const LL = this.fsLay(); if (!LL.view || typeof LL.view !== "object") LL.view = {}; if (v) LL.view[tf] = v; else delete LL.view[tf]; this._fsDirty = true; this.fsPersist(); if (!this.fsAuto()) this.forceUpdate(); }, /* a press on the chart puts the Indicators window and the search away */ onDown: () => { const g = this.state.fs; if (g && (g.ind || g.find != null || g.one || g.menu || g.dp)) this.fsSet({ ind: false, find: null, one: "", menu: false, dp: false }); }, onInd: (k, at) => { this._fsOneAt = at || null; this.fsSet({ one: k, ind: false, find: null, tool: "" }); }, /* the three buttons on a legend row (desktop) */ onIndAct: (k, act, at) => { const LL = this.fsLay(), ma = k.indexOf("ma:") === 0, o = ma ? LL.ma[+k.slice(3)] : LL[k]; if (!o) return; if (act === "edit") { this._fsOneAt = at || null; this.fsSet({ one: k, ind: false, find: null, tool: "" }); return; } if (act === "hide") o.hid = !o.hid; else if (ma) LL.ma.splice(+k.slice(3), 1); else { o.on = false; o.hid = false; } if (this.state.fs && this.state.fs.one) this.fsSet({ one: "" }); this.fsSaveLay(); }, saveDraw: (sym, arr) => { const D = this.fsDraws(), was = !!this._fsDirty; if (arr.length) D[sym] = arr; else delete D[sym]; this.fsPersist(); if (was !== !!this._fsDirty) this.forceUpdate(); }, onSel: (b) => { const g = this.state.fs; if (g && !!g.sel !== !!b) this.fsSet({ sel: !!b }); }, onTool: (t) => { const g = this.state.fs; if (g && g.tool !== t) this.fsSet({ tool: t }); } }); this._fsKey = null; }
+    if (!this._fsc) { this._fsc = new AyFsChart(this._fsHost, { /* 2 Jan 2027 (20270102j): the zoom and the place the user left the chart at, for D and for W, go into the layout (L.view) and so from stock to stock and, saved like the rest of the layout, from visit to visit */ onView: (tf, v) => { const LL = this.fsLay(); if (!LL.view || typeof LL.view !== "object") LL.view = {}; if (v) LL.view[tf] = v; else delete LL.view[tf]; this._fsDirty = true; this.fsPersist(); if (!this.fsAuto()) this.forceUpdate(); }, /* a press on the chart puts the Indicators window and the search away */ onDown: () => { const g = this.state.fs; if (g && (g.ind || g.find != null || g.one || g.menu || g.dp)) this.fsSet({ ind: false, find: null, one: "", menu: false, dp: false }); }, onInd: (k, at) => { this._fsOneAt = at || null; this.fsSet({ one: k, ind: false, find: null, tool: "" }); }, /* the three buttons on a legend row (desktop) */ onIndAct: (k, act, at) => { const LL = this.fsLay(), ma = k.indexOf("ma:") === 0, o = ma ? LL.ma[+k.slice(3)] : LL[k]; if (!o) return; if (act === "edit") { this._fsOneAt = at || null; this.fsSet({ one: k, ind: false, find: null, tool: "" }); return; } if (act === "hide") o.hid = !o.hid; else if (ma) LL.ma.splice(+k.slice(3), 1); else { o.on = false; o.hid = false; } if (this.state.fs && this.state.fs.one) this.fsSet({ one: "" }); this.fsSaveLay(); }, saveDraw: (sym, arr) => { const D = this.fsDraws(), was = !!this._fsDirty; if (arr.length) D[sym] = arr; else delete D[sym]; this.fsPersist(); if (was !== !!this._fsDirty) this.forceUpdate(); }, onSel: (b) => { const g = this.state.fs; if (g && !!g.sel !== !!b) this.fsSet({ sel: !!b }); }, onTool: (t) => { const g = this.state.fs; if (g && g.tool !== t) this.fsSet({ tool: t }); } }); this._fsKey = null; }
     const L = this.fsLay(), ay = document.querySelector(".ay"), key = [f.sym, f.tf, AY.built, L.scr.on ? 1 : 0, ay ? ay.className : "", f.pc ? "pc" + f.pc.date + f.pc.time : "", L.ins.on ? "i" + L.ins.per + (L.ins.a || "") + (L.ins.b || "") : ""].join("|"); this._fsc.desk = !!(ay && /(^| )desk( |$)/.test(ay.className));
     if (key !== this._fsKey) { const D = this.fsData(f.sym, f.tf); if (D === "loading") return; this._fsKey = key; this._fsc.theme(); this._fsc.setLayout(L); this._fsc.setMagnet(L.magnet !== false); if (D && this._fsc.D && this._fsc.D.key === D.key) D.di = null; this._fsc.setView(L.view); this._fsc.setData(D || null, true);
       const cur = root.querySelector(".fslr .cur"); if (cur && cur.scrollIntoView) { try { const box = cur.parentElement, r = cur.getBoundingClientRect(), b = box.getBoundingClientRect(); if (r.top < b.top + 4 || r.bottom > b.bottom - 4) box.scrollTop += r.top - b.top - b.height / 2 + r.height / 2; } catch (e) {} } }
@@ -8384,7 +8379,7 @@ class Component extends DCLogic {
     if (!AY) return { rootCls: rootBase, tabs: [], modes: [], terms: [], ticker: [], sugg: [], bnav: [], moreTabs: [], v: { funds: true }, d: {}, sc: {}, ro: {}, mx: {}, ra: {}, an: {}, fs: {}, w: {}, b: {}, pv: {}, ar: {}, mp: { kp: [], rows: [], trades: [] }, g: { secs: [] }, sp: { has: false, none: false, chips: [], rows: [], minis: [], mrows: [], pm: {}, nm: {}, f: { moves: [] } } };
     const M = s.mode, T = NOMFS && s.mode === "m" ? "L" : s.term, dm = M; this._nav = null; this._fsNavMap = {};
     const pcNoLong = (() => { try { const P = this._pc; if (!P || s.tab !== "pc" || s.mode !== "s" || !this.pcOpen()) return false; if (P.replay) { const dd = AY.U.s.datesAll; return !pcWkDone(dd[dd.length - 1]); } return !(P.data && (P.data.weekly || (P.data.date && pcWkDone(P.data.date)))); } catch (e) { return false; } })();
-    const DD = (key, aria, opts, val, set, o2) => { o2 = o2 || {}; const open = s.dd === key, q = open ? (s.ddq || "").toLowerCase() : ""; /* 20270102i: o2.multi = the plural noun of a dropdown that takes several choices ("sectors"): a numbered option is ticked or unticked and the list stays open; any other option (All, Uptrend only) stands alone and closes it */ const multi = !!o2.multi, sel = multi && typeof val === "string" && /^\d+(,\d+)*$/.test(val) ? val.split(",") : null, tog = (v) => { const c = sel ? sel.slice() : [], k = c.indexOf(v); if (k >= 0) c.splice(k, 1); else c.push(v); c.sort((p, q) => p - q); return c.join(","); };
+    const DD = (key, aria, opts, val, set, o2) => { o2 = o2 || {}; const open = s.dd === key, q = open ? (s.ddq || "").toLowerCase() : ""; /* 20270102j: o2.multi = the plural noun of a dropdown that takes several choices ("sectors"): a numbered option is ticked or unticked and the list stays open; any other option (All, Uptrend only) stands alone and closes it */ const multi = !!o2.multi, sel = multi && typeof val === "string" && /^\d+(,\d+)*$/.test(val) ? val.split(",") : null, tog = (v) => { const c = sel ? sel.slice() : [], k = c.indexOf(v); if (k >= 0) c.splice(k, 1); else c.push(v); c.sort((p, q) => p - q); return c.join(","); };
       const cur = sel && sel.length > 1 ? { l: sel.length + " " + o2.multi, ic: "gi-none" } : (opts.find((o) => o.v === val) || opts[0] || { l: "" }); const shut = { dd: null, ddq: "" };
       /* the list as drawn: the ones that were ticked when the list opened come first, after the options that stand alone (All, Uptrend only); lsV = the last of them, which carries the line */
       const isN = (o) => multi && /^\d+$/.test(o.v), top0 = multi && open ? (s.ddTop && s.ddTop.k === key ? s.ddTop.v : (sel || [])) : [], inTop = (o) => isN(o) && top0.indexOf(o.v) >= 0; let lsV = null;
@@ -8573,7 +8568,7 @@ class Component extends DCLogic {
     const UPV = "up", upSet = (kinds) => this.memo("ups" + dm + T + kinds.join("+"), () => { const st = new Set(); kinds.forEach((kd) => comps(kd).forEach((c) => { if (c[T] && c[T] !== " " && isUp(c[T])) st.add(c.k); })); return st; });
     const upIdxMem = () => this.memo("upx" + dm + T, () => { const ks = upSet(["maj", "fac"]), st = new Set(); (U.idxMem || []).forEach((arr, k) => { if (arr && ks.has(k)) arr.forEach((i) => st.add(i)); }); return st; });
     const upIdxSyms = () => this.memo("upxs" + dm + T, () => { const st = new Set(); upIdxMem().forEach((i) => { if (U.items[i]) st.add(U.items[i][0]); }); return st; });
-    /* 20270102i: a filter can hold several choices, their numbers joined by commas. selOf = the chosen numbers (none for "all" and for "uptrend ones only"); idxMemOf = the stocks of any of the chosen indices */
+    /* 20270102j: a filter can hold several choices, their numbers joined by commas. selOf = the chosen numbers (none for "all" and for "uptrend ones only"); idxMemOf = the stocks of any of the chosen indices */
     const selOf = (v) => (v == null || v === "" || v === UPV ? [] : String(v).split(",")), inSel = (v, x) => (v.indexOf(",") < 0 ? x === v : v.split(",").indexOf(x) >= 0), idxMemOf = (v) => { const ks = selOf(v).filter((k) => U.idxMem && U.idxMem[+k]); if (!ks.length) return null; const st = new Set(); ks.forEach((k) => U.idxMem[+k].forEach((i) => st.add(i))); return st; };
     const okGrp = (it, v) => v === "" || (v === UPV ? upSet(["sec"]).has(it[2]) : inSel(v, String(it[2]))), okInd = (it, v) => v === "" || (v === UPV ? upSet(["ind"]).has(it[3]) : inSel(v, String(it[3])));
     const withUp = (opts, label) => opts.slice(0, 1).concat([{ v: UPV, l: label, ic: "gi-none" }], opts.slice(1)), upL = { grp: "Uptrend " + NOUN[dm][3].toLowerCase() + " only", ind: "Uptrend industries only", idx: "Uptrend indices only" };
@@ -9118,8 +9113,5 @@ class Component extends DCLogic {
 }
 
 </script>
-<script>/* website build 20270102i: the app is the page itself (no inner frame) */
-window.addEventListener('message',function(e){var d=e.data;if(!d||d.ay!=='theme')return;try{var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',d.theme==='light'?'#f5f5f7':'#000000');}catch(x){}});
-if('serviceWorker' in navigator){window.addEventListener('load',function(){var rl=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(rl)return;rl=true;location.reload();});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){try{var up=r.update();if(up&&up.catch)up.catch(function(){});}catch(e){}}).catch(function(){});});}</script>
 </body>
 </html>
