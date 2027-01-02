@@ -565,3 +565,136 @@ BREADTH > BREAKOUT COUNT
 - The chart moves like the stock chart. Drag it sideways to go back and forward in time. Drag the prices at the right of either part up or down to stretch or squeeze that part. Drag the dates to stretch or squeeze the time. Two fingers, or Ctrl + wheel, zoom; a sideways wheel moves it. A double click (double tap) on the prices or the dates puts that one back, on the chart everything; 1Y / 3Y / All also put it back.
 - A plain up-and-down wheel, or a finger moving up or down, still scrolls the page.
 - After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231d (cache ay-viewer-v258), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231c:
+TRADEBOOK (desktop)
+- The figures are laid out as MProfit's Performance Snapshot is: first transaction date and current valuation (in a period: opening and closing valuation), total investment and total withdrawal, the XIRR card with its period and a bar on a scale, total gain with its %, then realised gain, unrealised gain and total income.
+- Below them: Nifty 50 and Nifty 500 for the same period, and the portfolio's beta against Nifty 50 over the last 6 months and the last 1 year. Beta is for the holdings on the day the figures are worked out to (today, or the last day of the chosen period), each weighted by its value; a holding without enough price history is left out, and the card then says what share of the holdings it covers.
+- XIRR is shown to two decimals.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231e (cache ay-viewer-v259), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d:
+ANALYTICS (desktop; the list that was named Tradebook)
+- Renamed to Analytics.
+- The figures take three short rows: opening and closing valuation side by side, total investment and total withdrawal side by side, the XIRR with its bar beside them; then realised gain, unrealised gain, total income and total gain in one line; then Nifty 50, Nifty 500 and beta.
+- A "Prices needed" card lists every price the calculation is waiting for: the stock, the number of shares, the day whose closing price is wanted and what it is for, with a box to type it. The triangle keeps the rest.
+- A line asks for the order book from inception, for an accurate XIRR.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231f (cache ay-viewer-v260), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231e:
+ANALYTICS (desktop)
+- Download report: a PDF of the period chosen, with the figures, the holdings (quantity, average cost, invested, price, value, P&L, weight) and the notes (prices needed, prices typed, splits, dividends). It is made in the browser; nothing is uploaded.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231g (cache ay-viewer-v261), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d (20261231e and 20261231f were not sent):
+DESKTOP
+- The Watchlist tab is now Tools, with Watchlist, Portfolio, Analytics and Hedge inside it. The Guide tab is not shown on desktop. Phone and landscape are as before.
+- Hedge: the Nifty December-put hedge backtest, behind a password. It stays open until the browser tab is closed or Lock is pressed.
+ANALYTICS (the list that was named Tradebook)
+- Shorter figures: opening and closing valuation side by side, total investment and withdrawal side by side, XIRR beside them; realised, unrealised, total income and total gain in one line.
+- Prices needed: every price the calculation is waiting for, with the stock, the shares, the day and what it is for. It glows until filled.
+- Download report: a PDF of the period chosen.
+- A stock whose prices with us start later (an IPO or a demerger) and that the file sells without a purchase is taken as bought at its first close.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231h (cache ay-viewer-v262), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d (20261231e, f and g were not sent):
+DESKTOP
+- The Watchlist tab is now Tools, with Watchlist, Portfolio, Analytics and Hedge inside it. The Guide tab is not shown on desktop. Phone and landscape are as before.
+- Hedge: the Nifty December-put hedge backtest, behind a password, with three signals: Daily, Weekly and Strength. It stays open until the browser tab is closed or Lock is pressed.
+ANALYTICS (the list that was named Tradebook)
+- Shorter figures: opening and closing valuation side by side, total investment and withdrawal side by side, XIRR beside them; realised, unrealised, total income and total gain in one line.
+- Prices needed: every price the calculation is waiting for, with the stock, the shares, the day and what it is for. It glows until filled.
+- Download report: a PDF of the period chosen.
+- Shares a file sells without a purchase: a stock whose prices with us start later (an IPO or a demerger) is taken as bought at its first close. An MProfit export now asks for the others in Prices needed, with the close of the file's first day; until it is typed the sale counts in full as before.
+- Built-in closes for Analytics only: Optimystix Entertainment India (14 Aug 2026 onwards), used until the stock is in our sheets; a price you type comes first.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231i (cache ay-viewer-v263), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d (20261231e, f, g and h were not sent):
+DESKTOP
+- The Watchlist tab is now Tools, with Watchlist, Portfolio, Analytics and Hedge inside it. The Guide tab is not shown on desktop. Phone and landscape are as before.
+- Hedge: the Nifty December-put hedge backtest, behind a password, with three signals: Daily, Weekly and Strength (Strength has nothing to set). It stays open until the browser tab is closed or Lock is pressed.
+ANALYTICS (the list that was named Tradebook)
+- Shorter figures: opening and closing valuation side by side, total investment and withdrawal side by side, XIRR beside them; realised, unrealised, total income and total gain in one line.
+- Prices needed: every price the calculation is waiting for, with the stock, the shares, the day and what it is for. It glows until filled.
+- Download report: a PDF of the period chosen.
+- Shares a file sells without a purchase: a stock whose prices with us start later (an IPO or a demerger) is taken as bought at its first close. An MProfit export now asks for the others in Prices needed, with the close of the file's first day; until it is typed the sale counts in full as before.
+- Built-in closes for Analytics only: Optimystix Entertainment India (14 Aug 2026 onwards), used until the stock is in our sheets; a price you type comes first.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231j (cache ay-viewer-v264), built-in data: stocks, funds, world and Global X to 29 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d (20261231e to i were not sent):
+DESKTOP
+- The Watchlist tab is now Tools, with Watchlist, Portfolio, Analytics and Hedge inside it. The Guide tab is not shown on desktop. Phone and landscape are as before.
+- Hedge: the Nifty December-put hedge backtest, behind a password, with three signals: Daily, Weekly and Strength (Strength has nothing to set). It stays open until the browser tab is closed or Lock is pressed.
+ANALYTICS (the list that was named Tradebook)
+- Shorter figures: opening and closing valuation side by side, total investment and withdrawal side by side, XIRR beside them; realised, unrealised, total income and total gain in one line.
+- Prices needed: every price the calculation is waiting for, with the stock, the shares, the day and what it is for. It glows until filled.
+- Download report: a PDF of the period chosen.
+- Shares a file sells without a purchase: a stock whose prices with us start later (an IPO or a demerger) is taken as bought at its first close. An MProfit export now asks for the others in Prices needed, with the close of the file's first day; until it is typed the sale counts in full as before.
+- Built-in closes for Analytics only: Optimystix Entertainment India (14 Aug 2026 onwards), used until the stock is in our sheets; a price you type comes first.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+31 Dec 2026 build 20261231k (cache ay-viewer-v265), built-in data: stocks to 31 Dec 2026; funds, world and Global X to 30 Dec 2026; a newer pack.csv or output sheet is used when present
+Upload all four files: index.html, app.html, sw.js and trend-states.json (sec-map.js, manifest.json and saf-screens.js are unchanged copies).
+Changes since 20261231d (20261231e to j were not sent):
+DATA
+- Built from the 31 Dec 2026 5:21 PM export.
+DESKTOP
+- The Watchlist tab is now Tools, with Watchlist, Portfolio, Analytics and Hedge inside it. The Guide tab is not shown on desktop. Phone and landscape are as before.
+- Hedge: the Nifty December-put hedge backtest, behind a password, with three signals: Daily, Weekly and Strength (Strength has nothing to set). It stays open until the browser tab is closed or Lock is pressed.
+ANALYTICS (the list that was named Tradebook)
+- Shorter figures: opening and closing valuation side by side, total investment and withdrawal side by side, XIRR beside them; realised, unrealised, total income and total gain in one line.
+- Prices needed: every price the calculation is waiting for, with the stock, the shares, the day and what it is for. It glows until filled.
+- Download report: a PDF of the period chosen.
+- Shares a file sells without a purchase: a stock whose prices with us start later (an IPO or a demerger) is taken as bought at its first close. An MProfit export now asks for the others in Prices needed, with the close of the file's first day; until it is typed the sale counts in full as before.
+- Built-in closes for Analytics only: Optimystix Entertainment India (14 Aug 2026 onwards), used until the stock is in our sheets; a price you type comes first.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+1 Jan 2027 build 20270101a (cache ay-viewer-v267), built-in data: stocks to 31 Dec 2026; funds, world and Global X to 30 Dec 2026; a newer pack.csv or output sheet is used when the site has one.
+FULL-SCREEN CHART ON DESKTOP: INSIGHTS
+- Three cards right under the stock list: Returns (XIRR and max drawdown for buy and hold and for our trades: entry 2%, adds 4% and 4%, sold at D; all our data or a custom period), Trend (the stock, its sector and its industry: arrow, days in trend, change since) and Peers (the 5 strongest stocks of the industry by momentum). A peer opens in the chart with a click. The industry named in the Peers heading opens that industry in TrendMatrix, on the chart's timeframe (D = SHORT, W = LONG).
+- A stock's time in trend reads the same in these cards as in TrendMatrix: calendar days on D, weeks to the last completed week on W.
+- A click on a card's heading shuts it to the heading; the list gets the room. The list's own heading stays in place while the stocks scroll.
+- On the chart: a dotted line from the day the present trend started, with its date.
+- One button in the chart's bar switches all of it; every choice is kept with the layout. Landscape and phone are unchanged.
+- In the chart on desktop, Space goes to the next stock of the list like the down arrow; Shift + Space goes to the one before.
+- Tools > Hedge opens on the weekly 30-week EMA (it was the 200-day SMA), and goes back to it with every reload. Funds Analytics uses whichever signal is chosen there (daily or weekly SMA / EMA, or Strength).
+- Tools on desktop has a fifth list, Funds Analytics (no password): add the funds you hold with a % each (or Equal weight); nothing else is asked. It shows the portfolio's beta for 6 months and 1 year, the hedge of the week (Hedge on / Hedge off, said once the week has closed; when on: lots for every Rs 1 crore of the Nifty December yearly expiry put, strike nearest to Nifty in 500s or 1000s, no price), and what the same funds would have done with the hedge, for a monthly SIP from the oldest fund's first day (a fund that began later gets its share on its own first day): XIRR and worst fall in %, side by side, with a Portfolio chart and a Drawdown chart of the two.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+
+2 Jan 2027 build 20270102a (cache ay-viewer-v268), built-in data: stocks to 31 Dec 2026; funds, world and Global X to 30 Dec 2026; a newer pack.csv or output sheet is used when the site has one.
+FUNDS ANALYTICS IS ON THE FUNDS PAGE, AND ITS HEDGE OF THE WEEK UPDATES WITH EVERY EXPORT
+- Funds Analytics has moved: desktop, Funds, Tools (Watchlist, Portfolio, Funds Analytics). The stocks page's Tools is Watchlist, Portfolio, Analytics, Hedge. The funds and % already typed are kept.
+- IMPORTANT: export the daily pack with the NEW ALPHAYANTRA-Exporter (20270102a) from now on. It adds USD/INR to the export (rows fx.d and fx.usdinr), read from the India / USDINR row of the World Markets sheet, so nothing new has to be kept up.
+- With that in the export, "Hedge this week" in Funds Analytics is read on the last completed week for every signal, Strength included. An export of an older Exporter still works; Strength is then read up to 29 Dec 2026 only.
+- Not changed: Tools > Hedge (its backtest needs option prices) and the "If hedged" figures and charts of Funds Analytics, which end on 29 Dec 2026 for the same reason.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
+2 Jan 2027 (b), build 20270102b (cache ay-viewer-v269): full-screen chart on desktop, Returns card: when buy and hold has the higher XIRR for the period shown, the card gives max drawdown only (no XIRR column, no "Our trades: entry 2%, adds 4% and 4%" line; the dates are its last line). Otherwise as before. Export with Exporter 20270102a or later, as above.
+2 Jan 2027 (c), build 20270102c (cache ay-viewer-v270): full-screen chart on desktop, Returns card: XIRR is never shown. The card gives max drawdown for buy and hold and for our trades, then the dates and the line "Our trades: entry 2%, adds 4% and 4%, sold at D", on every stock. (Build b, a few minutes earlier, hid XIRR only where buy and hold had the higher one.)
+2 Jan 2027 (d), build 20270102d (cache ay-viewer-v271): full-screen chart on desktop, Peers card: a grip on its top edge; drag it up to see more peers of the industry (as many as fit while the list keeps its room), down for five again; kept with the layout. A stock that is alone in its industry gets the stocks of its sector as peers, and the heading names and opens the sector.
+2 Jan 2027 (e), build 20270102e (cache ay-viewer-v272): full-screen chart. The zoom, the place and the price scale you leave the chart at are kept for the next stock and saved with the layout (daily and weekly each keep their own; a double click on the chart goes back to the opening range). The opening range has more room right of the last bar. The Peers card lists every peer and scrolls; its grip sets how tall the list is.
+2 Jan 2027 (f), build 20270102f (cache ay-viewer-v273): Dashboard, stocks: the line under the headline is now a market note in place of the count sentence. SHORT (daily): Add / Follow the weekly / Be cautious / Stay invested. LONG (weekly): Add / Wait / Hold / No new entries / No new adds. It is read from the share of stocks in uptrend (and, weekly, whether it is higher than 4 weeks before). Funds, World and Global X keep their sentence.
+2 Jan 2027 (g), build 20270102g (cache ay-viewer-v274): the Dashboard's market note says what to do with which stocks: "Add to stocks showing strength", "Wait. Exit stocks showing weakness", "Hold stocks showing strength", "No new adds. Hold stocks showing strength", "No new entries. Exit stocks showing weakness", "Be cautious. Exit stocks showing weakness", "Stay invested in stocks showing strength". The readings they go with are unchanged.
+2 Jan 2027 (h), build 20270102h (cache ay-viewer-v275): the daily note no longer says "Follow the weekly". Between 10% and 30% it gives the words directly (for example "Wait. Exit stocks showing weakness. Few stocks are in uptrend, and the number is still falling.").
+2 Jan 2027 (i), build 20270102i (cache ay-viewer-v276), built-in data from the export of 2 Jan 2027 3:07 PM: stocks and funds to 1 Jan 2027; world and Global X to 31 Dec 2026.
+DROPDOWNS TAKE SEVERAL CHOICES
+- Sector, Industry, Index and Market cap in TrendMatrix and Screeners (and the Category / Region / Theme dropdown of Funds, World and Global X) now have tick boxes: tick as many as you want, for example Automobile and Healthcare together. The list stays open while you tick; press anywhere outside to close it.
+- A stock is listed when it is in any of the ticked sectors, and any of the ticked industries, and any of the ticked indices, and any of the ticked market caps.
+- The button reads the one name, or "2 sectors" / "3 industries" / "2 indices" / "2 market caps"; hold the pointer on it for the names. The line above the list names them too.
+- Each time a list is opened, the ticked ones come first, with a line under them. They do not jump while you are ticking.
+- "All ..." clears the ticks; "Uptrend ... only" and a typed market cap range stand alone, as before. Typing in the search box and Enter ticks the first match.
+- Sort, RS Rating, SAF screen and the Ratio Charts dropdown are single choices, as before.
+- After uploading, open the web app, close it fully and open it again so the new version is picked up.
